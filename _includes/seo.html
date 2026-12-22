@@ -81,4 +81,30 @@
 {% if site.baidu_site_verification %}
   <meta name="baidu-site-verification" content="{{ site.baidu_site_verification }}" />
 {% endif %}
+{% if page.url == "/" %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "url": {{ canonical_url | jsonify }},
+  "name": {{ site.title | jsonify }},
+  "mainEntity": {
+    "@type": "Person",
+    "@id": {{ canonical_url | append: "#person" | jsonify }},
+    "name": {{ site.author.name | jsonify }},
+    "url": {{ canonical_url | jsonify }},
+    "image": {{ site.author.avatar | absolute_url | jsonify }},
+    "description": {{ site.description | jsonify }},
+    "affiliation": [
+      {"@type": "CollegeOrUniversity", "name": "Singapore University of Technology and Design", "alternateName": "SUTD"},
+      {"@type": "Organization", "name": "ByteDance Seed"}
+    ],
+    "sameAs": [
+      {{ site.author.googlescholar | jsonify }},
+      {{ site.author.github | prepend: "https://github.com/" | jsonify }}
+    ]
+  }
+}
+</script>
+{% endif %}
 <!-- end SEO -->

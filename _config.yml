@@ -6,8 +6,8 @@
 # `jekyll serve`. If you change this file, please restart the server process.
 
 # Site Settings
-title                    : "Yuhao Wu's Homepage"
-description              : "PhD Candidate in NLP at SUTD. Research on long-form generation, long-context LLMs, RL-based alignment and evaluation."
+title                    : "Yuhao Wu | NLP at SUTD and ByteDance Seed"
+description              : "Yuhao Wu is a PhD candidate at SUTD and a research intern at ByteDance Seed studying long-context language models, long-form generation and evaluation."
 repository               : "mozhu621/CV"
 url                      : "https://mozhu621.github.io"
 baseurl                  : "/CV"

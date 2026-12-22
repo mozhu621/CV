@@ -60,7 +60,15 @@
         margin-top: -10em;
     }
   }
-  h1 {
+  .profile-home & h2 {
+    font-size: $type-size-3;
+  }
+
+  .profile-home & h3 {
+    font-size: $type-size-4;
+  }
+
+  h1, .profile-home & h2 {
     margin-top: 1em;
     padding-bottom: 0.5em;
     border-bottom: 1px solid $border-color;

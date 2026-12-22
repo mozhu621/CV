@@ -1,6 +1,7 @@
 ---
 permalink: /
 title: ""
+page_class: profile-home
 excerpt: ""
 author_profile: true
 redirect_from:
@@ -10,7 +11,7 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-I am a third-year PhD candidate at the **Singapore University of Technology and Design (SUTD)** (in collaboration with MIT & Zhejiang University), advised by Prof. [Wenxuan Zhang](https://isakzhang.github.io/) and Prof. [Roy Ka-Wei Lee](https://www.roylee.sg/). My research focuses on **long-form generation** and **long-context capabilities of LLMs**, spanning data generation, chain-of-thought and planning, RL-based training and alignment, and end-to-end evaluation for long text, code, and reasoning.
+I am a PhD candidate in natural language processing at the **Singapore University of Technology and Design (SUTD)** (in collaboration with MIT & Zhejiang University), advised by Prof. [Wenxuan Zhang](https://isakzhang.github.io/) and Prof. [Roy Ka-Wei Lee](https://www.roylee.sg/). My research focuses on **long-form generation** and **long-context capabilities of LLMs**, spanning data generation, chain-of-thought and planning, RL-based training and alignment, and end-to-end evaluation for long text, code, and reasoning.
 
 I am currently a research intern at **ByteDance Seed**, working on large-scale pretraining data synthesis and Skill-Augmented Pretraining. Previously, I interned at **Kimi (Moonshot AI)** on Kimi-K2 long-context capabilities, and at **Zhipu AI** on the GLM-4.x series via long-form generation with RL.
 
@@ -23,7 +24,7 @@ For a complete publication and citation record, see my [Google Scholar profile](
 
 <span class='anchor' id='news'></span>
 
-# 🔥 News
+## 🔥 News
 
 - *2026.04*: &nbsp;🎉 **SuperWriter** accepted to **ACL 2026 Findings** — reflection-driven long-form writing with LLMs!
 - *2026.04*: &nbsp;🏅 Received **Tencent Student Travel Grant** for ICLR 2026 (10 recipients worldwide).
@@ -38,7 +39,7 @@ For a complete publication and citation record, see my [Google Scholar profile](
 
 <span class='anchor' id='experience'></span>
 
-# 💼 Experience
+## 💼 Experience
 
 **ByteDance Seed &mdash; Algorithm Research Intern** <span style="float:right;color:#888;font-weight:normal;">Dec. 2025 – Present &nbsp;·&nbsp; Beijing</span>
 - Participated in LLM Pretrain-Level data synthesis research; designed high-quality pretraining data pipelines and explored the impact of large-scale synthetic data on model capabilities.
@@ -55,7 +56,7 @@ For a complete publication and citation record, see my [Google Scholar profile](
 
 <span class='anchor' id='education'></span>
 
-# 🎓 Education
+## 🎓 Education
 
 - *Sep. 2023 – Present* &emsp; **Ph.D.** in Natural Language Processing, Singapore University of Technology and Design (SUTD). Advisors: Prof. [Wenxuan Zhang](https://isakzhang.github.io/) and Prof. [Roy Ka-Wei Lee](https://www.roylee.sg/).
 - *Sep. 2024 – Jul. 2025* &emsp; **Visiting Ph.D. Student**, Tsinghua University (THU), Beijing.
@@ -64,18 +65,18 @@ For a complete publication and citation record, see my [Google Scholar profile](
 
 <span class='anchor' id='publications'></span>
 
-# 📝 Selected Publications
+## 📝 Selected Publications
 
 <small>\* denotes equal contribution &nbsp;|&nbsp; ^ denotes supervised student &nbsp;|&nbsp; For complete list see <a href="https://scholar.google.com/citations?user=XIyHTG0AAAAJ" target="_blank">Google Scholar</a></small>
 
-## Technology Reports
+### Technology Reports
 
 - **Co-author** — *Kimi Linear: An Expressive, Efficient Attention Architecture*. Moonshot AI, 2025.
 - **Co-author** — *GLM-4.5: Agentic, Reasoning, and Coding (ARC) Foundation Models*. Zhipu AI, 2025.
 - **Co-author** — *Kimi K2.5: Visual Agentic Intelligence*. Moonshot AI, 2026.
 - **Co-author** — *Seed2.0 Model Card: Towards Intelligence Frontier for Real-World Complexity*. ByteDance Seed, 2026.
 
-## Papers
+### Papers
 
 - <span style="color:#2471a3;font-weight:600;">[ICLR 2026 Oral]</span> **Yuhao Wu\***, Yushi Bai\*, Zhiqiang Hu, Roy Ka-Wei Lee, Juanzi Li. [LongWriter-Zero: Mastering Ultra-Long Text Generation via Reinforcement Learning](https://arxiv.org/abs/2506.18841). \[[Code](https://github.com/THUDM/LongWriter-Zero)\]
 
@@ -104,11 +105,11 @@ For a complete publication and citation record, see my [Google Scholar profile](
 
 <span class='anchor' id='blog'></span>
 
-# ✍️ Blog
+## ✍️ Blog
 
 <div class="home-blog-column">
   <p class="home-blog-column__meta">Research note · Updated 3 Aug 2026</p>
-  <h2><a href="{{ '/blog/data-driven-rsi/' | relative_url }}">Data-driven RSI：Eval、Synthetic Data Ladder 与轨迹产线</a></h2>
+  <h3><a href="{{ '/blog/data-driven-rsi/' | relative_url }}">Data-driven RSI：Eval、Synthetic Data Ladder 与轨迹产线</a></h3>
   <p>RSI 真正想接过的是基础模型团队持续推动的研究循环。这里从 Data 出发，讨论会自我生长的 eval、Synthetic Data Ladder，以及 Harness–Evolve 轨迹产线。</p>
   <p class="home-blog-column__links"><a href="{{ '/blog/data-driven-rsi/' | relative_url }}">中文版 →</a><span>·</span><a href="{{ '/blog/data-driven-rsi/en/' | relative_url }}">English →</a><span>·</span><a href="{{ '/blog/' | relative_url }}">全部文章</a></p>
 </div>
